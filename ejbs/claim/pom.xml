@@ -81,18 +81,5 @@
             <url>https://repo.osgeo.org/repository/release/</url>
         </repository>
         
-        <repository>
-            <id>MavenCentral</id>
-            <name>Maven repository</name>
-            <url>http://repo1.maven.org/maven2</url>
-            <releases>
-                <enabled>true</enabled>
-                <updatePolicy>never</updatePolicy>
-            </releases>
-            <snapshots>
-                <updatePolicy>never</updatePolicy>
-                <enabled>false</enabled>
-            </snapshots>
-        </repository>
     </repositories>
 </project>
